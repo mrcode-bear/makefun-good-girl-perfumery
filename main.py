@@ -11,6 +11,9 @@ Second look: tuberose and jasmine sambac carry the floral heart,
 vanilla, tonka bean and cacao give the warm base, and the almond
 and coffee accents stay small enough not to turn it gourmand-heavy.
 The carrier, maceration time and patch test remain as written.
+Third look: the concentrate is one sixth of the batch, so the
+finished spray reads as an eau de parfum strength, and the dark
+bottle plus cool storage protect the floral notes while it rests.
 """
 
 from pathlib import Path
