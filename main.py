@@ -7,6 +7,10 @@ Perfumer's alcohol is the neutral carrier, not an extra fragrance note.
 Revision pass: kept the recipe text unchanged, rechecked the weights
 sum to a 60 g batch, the floral heart still leads, coffee and almond
 stay accents, and the safety and maceration steps stay in order.
+Second look: tuberose and jasmine sambac carry the floral heart,
+vanilla, tonka bean and cacao give the warm base, and the almond
+and coffee accents stay small enough not to turn it gourmand-heavy.
+The carrier, maceration time and patch test remain as written.
 """
 
 from pathlib import Path
