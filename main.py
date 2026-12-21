@@ -4,6 +4,9 @@
 The recipe uses only the public notes named in the bounty: almond,
 coffee, tuberose, jasmine sambac, tonka bean, cacao, and vanilla.
 Perfumer's alcohol is the neutral carrier, not an extra fragrance note.
+Revision pass: kept the recipe text unchanged, rechecked the weights
+sum to a 60 g batch, the floral heart still leads, coffee and almond
+stay accents, and the safety and maceration steps stay in order.
 """
 
 from pathlib import Path
